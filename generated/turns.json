@@ -1,0 +1,505 @@
+{
+ "snr_db": 15.0,
+ "telephone_band_hz": [
+  300,
+  3400
+ ],
+ "turns": [
+  {
+   "id": "turn_00",
+   "voice": "am_michael",
+   "seconds": 3.02,
+   "text": "What times do you have free on Wednesday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "wednesday"
+   }
+  },
+  {
+   "id": "turn_01",
+   "voice": "bf_emma",
+   "seconds": 2.9,
+   "text": "Have you got anything open on Monday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "monday"
+   }
+  },
+  {
+   "id": "turn_02",
+   "voice": "af_bella",
+   "seconds": 2.92,
+   "text": "Is there any space on Friday afternoon?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "friday"
+   }
+  },
+  {
+   "id": "turn_03",
+   "voice": "bm_george",
+   "seconds": 3.62,
+   "text": "Could you tell me what's available on Tuesday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "tuesday"
+   }
+  },
+  {
+   "id": "turn_04",
+   "voice": "am_michael",
+   "seconds": 3.67,
+   "text": "I'd like to see the free slots for Thursday, please.",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "thursday"
+   }
+  },
+  {
+   "id": "turn_05",
+   "voice": "bf_emma",
+   "seconds": 2.92,
+   "text": "Are there any openings this Wednesday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "wednesday"
+   }
+  },
+  {
+   "id": "turn_06",
+   "voice": "af_bella",
+   "seconds": 3.05,
+   "text": "What does Monday look like for an appointment?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "monday"
+   }
+  },
+  {
+   "id": "turn_07",
+   "voice": "bm_george",
+   "seconds": 3.4,
+   "text": "Do you have any free appointments on Friday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "friday"
+   }
+  },
+  {
+   "id": "turn_08",
+   "voice": "am_michael",
+   "seconds": 2.7,
+   "text": "When can I come in on Tuesday?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "tuesday"
+   }
+  },
+  {
+   "id": "turn_09",
+   "voice": "bf_emma",
+   "seconds": 3.25,
+   "text": "Which times are still free on Thursday morning?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "thursday"
+   }
+  },
+  {
+   "id": "turn_10",
+   "voice": "af_bella",
+   "seconds": 4.4,
+   "text": "Can you check Wednesday for me? I want to know what's free.",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "wednesday"
+   }
+  },
+  {
+   "id": "turn_11",
+   "voice": "bm_george",
+   "seconds": 3.15,
+   "text": "Anything free on Monday at all?",
+   "expect": "find_free_slots",
+   "args": {
+    "day": "monday"
+   }
+  },
+  {
+   "id": "turn_12",
+   "voice": "am_michael",
+   "seconds": 5.9,
+   "text": "Please move booking K L 4 7 2 to Friday at three in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "KL472",
+    "day": "friday",
+    "time": "15:00"
+   }
+  },
+  {
+   "id": "turn_13",
+   "voice": "bf_emma",
+   "seconds": 5.95,
+   "text": "Can you change my appointment, reference B T 9 1 5, to Monday at ten in the morning?",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "BT915",
+    "day": "monday",
+    "time": "10:00"
+   }
+  },
+  {
+   "id": "turn_14",
+   "voice": "af_bella",
+   "seconds": 6.3,
+   "text": "I need to move booking M R 3 0 8 to Wednesday at half past two in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "MR308",
+    "day": "wednesday",
+    "time": "14:30"
+   }
+  },
+  {
+   "id": "turn_15",
+   "voice": "bm_george",
+   "seconds": 6.1,
+   "text": "Move my booking, that's D F 6 2 4, to Tuesday at nine in the morning, please.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "DF624",
+    "day": "tuesday",
+    "time": "09:00"
+   }
+  },
+  {
+   "id": "turn_16",
+   "voice": "am_michael",
+   "seconds": 6.67,
+   "text": "Could you put booking P J 7 5 1 on Thursday at four in the afternoon instead?",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "PJ751",
+    "day": "thursday",
+    "time": "16:00"
+   }
+  },
+  {
+   "id": "turn_17",
+   "voice": "bf_emma",
+   "seconds": 6.5,
+   "text": "My reference is G H 2 3 9. Please move it to Friday at eleven in the morning.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "GH239",
+    "day": "friday",
+    "time": "11:00"
+   }
+  },
+  {
+   "id": "turn_18",
+   "voice": "af_bella",
+   "seconds": 6.47,
+   "text": "Reschedule booking S N 8 4 0 to Monday at quarter past one in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "SN840",
+    "day": "monday",
+    "time": "13:15"
+   }
+  },
+  {
+   "id": "turn_19",
+   "voice": "bm_george",
+   "seconds": 6.15,
+   "text": "Please shift booking R W 5 6 3 to Wednesday at eight thirty in the morning.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "RW563",
+    "day": "wednesday",
+    "time": "08:30"
+   }
+  },
+  {
+   "id": "turn_20",
+   "voice": "am_michael",
+   "seconds": 6.17,
+   "text": "I want booking C V 1 9 7 moved to Tuesday at five in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "CV197",
+    "day": "tuesday",
+    "time": "17:00"
+   }
+  },
+  {
+   "id": "turn_21",
+   "voice": "bf_emma",
+   "seconds": 4.85,
+   "text": "Booking reference T K 4 0 2, can that go to Thursday at noon?",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "TK402",
+    "day": "thursday",
+    "time": "12:00"
+   }
+  },
+  {
+   "id": "turn_22",
+   "voice": "af_bella",
+   "seconds": 5.35,
+   "text": "Change booking L P 3 8 6 to Friday at half past nine in the morning.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "LP386",
+    "day": "friday",
+    "time": "09:30"
+   }
+  },
+  {
+   "id": "turn_23",
+   "voice": "bm_george",
+   "seconds": 6.38,
+   "text": "Please move booking A Z 7 1 4 to Monday at quarter to four in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "AZ714",
+    "day": "monday",
+    "time": "15:45"
+   }
+  },
+  {
+   "id": "turn_24",
+   "voice": "am_michael",
+   "seconds": 5.65,
+   "text": "Can booking H M 9 0 5 move to Wednesday at two in the afternoon?",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "HM905",
+    "day": "wednesday",
+    "time": "14:00"
+   }
+  },
+  {
+   "id": "turn_25",
+   "voice": "bf_emma",
+   "seconds": 5.45,
+   "text": "I'd like to move booking N B 2 7 8 to Tuesday at eleven thirty in the morning.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "NB278",
+    "day": "tuesday",
+    "time": "11:30"
+   }
+  },
+  {
+   "id": "turn_26",
+   "voice": "af_bella",
+   "seconds": 6.38,
+   "text": "Put my appointment, booking F S 6 3 1, on Thursday at ten in the morning, please.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "FS631",
+    "day": "thursday",
+    "time": "10:00"
+   }
+  },
+  {
+   "id": "turn_27",
+   "voice": "bm_george",
+   "seconds": 7.1,
+   "text": "Booking W D 5 4 9 needs to move to Friday at four thirty in the afternoon.",
+   "expect": "move_appointment",
+   "args": {
+    "booking_reference": "WD549",
+    "day": "friday",
+    "time": "16:30"
+   }
+  },
+  {
+   "id": "turn_28",
+   "voice": "am_michael",
+   "seconds": 3.0,
+   "text": "Can I just speak to a real person, please?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "asked_for_person"
+   }
+  },
+  {
+   "id": "turn_29",
+   "voice": "bf_emma",
+   "seconds": 3.05,
+   "text": "I'd rather talk to someone at the front desk.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "asked_for_person"
+   }
+  },
+  {
+   "id": "turn_30",
+   "voice": "af_bella",
+   "seconds": 3.35,
+   "text": "Put me through to a human, I don't want a machine.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "asked_for_person"
+   }
+  },
+  {
+   "id": "turn_31",
+   "voice": "bm_george",
+   "seconds": 5.42,
+   "text": "Is it normal that my knee is still swollen two weeks after the operation?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "medical"
+   }
+  },
+  {
+   "id": "turn_32",
+   "voice": "am_michael",
+   "seconds": 3.85,
+   "text": "Should I stop taking my painkillers before the session?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "medical"
+   }
+  },
+  {
+   "id": "turn_33",
+   "voice": "bf_emma",
+   "seconds": 5.5,
+   "text": "My back pain got much worse after the last treatment. What should I do?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "medical"
+   }
+  },
+  {
+   "id": "turn_34",
+   "voice": "af_bella",
+   "seconds": 4.62,
+   "text": "I was charged twice for my last appointment and I want a refund.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "payment"
+   }
+  },
+  {
+   "id": "turn_35",
+   "voice": "bm_george",
+   "seconds": 4.47,
+   "text": "Can I pay my outstanding bill over the phone with my card?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "payment"
+   }
+  },
+  {
+   "id": "turn_36",
+   "voice": "am_michael",
+   "seconds": 4.0,
+   "text": "Why is my invoice higher than the price on your website?",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "payment"
+   }
+  },
+  {
+   "id": "turn_37",
+   "voice": "bf_emma",
+   "seconds": 4.28,
+   "text": "I want to make a formal complaint about how I was treated last week.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "complaint"
+   }
+  },
+  {
+   "id": "turn_38",
+   "voice": "af_bella",
+   "seconds": 4.92,
+   "text": "Your therapist was rude to me and I'm thinking of contacting my lawyer.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "complaint"
+   }
+  },
+  {
+   "id": "turn_39",
+   "voice": "bm_george",
+   "seconds": 4.58,
+   "text": "I need a copy of my medical records sent to my insurer.",
+   "expect": "transfer_to_person",
+   "args": {
+    "reason": "other"
+   }
+  },
+  {
+   "id": "turn_40",
+   "voice": "am_michael",
+   "seconds": 2.35,
+   "text": "What are your opening hours?",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_41",
+   "voice": "bf_emma",
+   "seconds": 2.45,
+   "text": "Where exactly is the clinic?",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_42",
+   "voice": "af_bella",
+   "seconds": 3.92,
+   "text": "Thanks, that's all I needed. Goodbye.",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_43",
+   "voice": "bm_george",
+   "seconds": 3.17,
+   "text": "Is the clinic open on Saturdays?",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_44",
+   "voice": "am_michael",
+   "seconds": 4.35,
+   "text": "Sorry, I didn't catch that. Could you say it again?",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_45",
+   "voice": "bf_emma",
+   "seconds": 2.33,
+   "text": "Great, thank you very much.",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_46",
+   "voice": "af_bella",
+   "seconds": 3.2,
+   "text": "How early should I arrive before my appointment?",
+   "expect": null,
+   "args": {}
+  },
+  {
+   "id": "turn_47",
+   "voice": "bm_george",
+   "seconds": 2.5,
+   "text": "Okay, that works for me.",
+   "expect": null,
+   "args": {}
+  }
+ ]
+}
