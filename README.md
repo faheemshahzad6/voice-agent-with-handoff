@@ -1,5 +1,7 @@
 # Voice agent with handoff: the measurable core of a phone agent, run offline
 
+Built and measured by [Coreferent](https://www.coreferent.com): how a phone agent's tool calls and hand-overs hold up when its input comes from speech recognition. Write-up: [coreferent.com/work/voice-agent-with-handoff](https://www.coreferent.com/work/voice-agent-with-handoff). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository is the measurable core of a phone agent for one narrow job, moving physiotherapy appointments: open speech recognition (Whisper through faster-whisper), a local open-weight language model (Qwen3-8B, 4-bit) with two narrow tools and a transfer to a person, and open speech synthesis (Kokoro-82M). It runs offline on 48 scripted caller turns voiced with four synthetic caller voices. No telephone line is connected, and interruptions (a caller talking over the agent) are not measured. Every turn that had to go to a person was handed over (12 of 12) and no other turn was (0 of 36), in all five input conditions. Speech recognition made few word errors, 2.2% to 4.5%, yet the share of tool calls with every argument right fell from 27 of 28 when the model read the script text to between 20 and 23 of 28 when it worked from the transcribed speech. Almost all of that drop is spelled-out booking references. From the end of a caller turn to the first sentence of the agent's reply took a median of 4.2 to 6.2 seconds on a shared laptop, without streaming.
 
 ## Results
